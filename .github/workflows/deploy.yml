@@ -36,7 +36,6 @@ jobs:
             ghcr.io/pelezi/portfolio:latest
             ghcr.io/pelezi/portfolio:${{ github.sha }}
           build-args: |
-            NEXT_PUBLIC_UMAMI_WEBSITE_ID=${{ secrets.NEXT_PUBLIC_UMAMI_WEBSITE_ID }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
